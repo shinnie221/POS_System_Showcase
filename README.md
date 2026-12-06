@@ -83,7 +83,7 @@
 
 - Used daily by a real café since deployment
 - Over 2,000 orders recorded
-- Built and maintained by [Cheng Shin Nie](https://github.com/shinnie221)
+- Built and maintained by [shinnie](https://github.com/shinnie221)
 
 ---
 
